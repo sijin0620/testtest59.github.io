@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+    body {
+        font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+        background-color: #f8f9fa;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        text-align: center;
+        font-weight: 700;
+        margin-top: 40px;
+        margin-bottom: 30px;
+        color: #333;
+    }
+
+    .festival-container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 40px;
+        padding: 20px 40px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .poster img {
+        width: 440px;
+        border-radius: 16px;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .info {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 12px;
+        background: white;
+        padding: 20px 25px;
+        border-radius: 16px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .info h2 {
+        margin-bottom: 6px;
+        color: #0066cc;
+    }
+
+    .info h4 {
+        margin: 0;
+        line-height: 1.6;
+        color: #333;
+    }
+
+    .info a {
+        color: #ff6600;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .info a:hover {
+        text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+        .festival-container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .poster img {
+            width: 90%;
+        }
+
+        .info {
+            width: 90%;
+        }
+    }
+</style>
+</head>
+<body>
+    <h1>영종 바람길 라이딩 페스타</h1>
+
+    <div class="festival-container">
+        <div class="poster">
+            <img src="라이딩페스타 포스터.png" alt="라이딩 페스타 포스터">
+        </div>
+
+        <div class="info">
+            <h2>🚴 자전거 퍼레이드</h2>
+            <h4>
+                개회식 및 준비운동: 9:30 집결<br>
+                일반부 - 왕복 약 18km / 11:00 출발<br>
+                가족부 - 왕복 약 10.5km / 11:20 출발
+            </h4>
+
+            <h2>🎉 행사 프로그램</h2>
+            <h4>
+                특별공연: 18:00 ~ 20:00<br>
+                출연: 소찬휘, 현진영, 마이티마우스, 라클라쎄, DJ세포
+            </h4>
+
+            <h4>
+                자전거 묘기공연 및 외발자전거 묘기<br>
+                커피 바이크 체험<br>
+                키즈바이크<br>
+                지역 예술인 공연<br>
+                체험프로그램<br>
+                먹거리존<br>
+                플리마켓
+            </h4>
+
+            <h3>
+                본 행사 이후 <strong>'2025 영종도 불꽃 페스타'</strong>가 진행됩니다.<br>
+                <a href="index.html">← 2025 영종도 불꽃 페스타 가기</a>
+            </h3>
+        </div>
+    </div>
+</body>
+</html>
+
